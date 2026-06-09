@@ -1,0 +1,82 @@
+header{
+    background-color: rgb(227, 224, 224);
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 200px;
+    position: fixed;
+
+}
+
+.logo{
+    color: rgb(81, 81, 225);
+    font-size: 40px;
+}
+
+.nav a{
+    color: rgb(81, 81, 225);
+    font-size: 28px;
+    padding-left: 30px;
+
+}
+
+.nav a:hover{
+    color: blueviolet;
+}
+
+section{
+    padding: 100px 200px;
+}
+
+.main{
+    width: 100%;
+    background: url(nn.png) no-repeat ;
+    background-size: cover;
+    height: 1100px;
+    display: flex;
+    align-items: center;
+    color:blue;
+    background-attachment: fixed;
+}
+
+.view{
+    color: white;
+    background-color: blue;
+    font-size: 30px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+
+.view:hover{
+    background-color: rgb(116, 116, 237);
+}
+
+.title{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    color: blue;
+    margin-bottom: 30px;
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+}
+
+.card{
+    background-color: aliceblue;
+    box-shadow :black;
+    padding: 25px;
+    border-radius: 50px;
+    margin: 30px;
+    transition: 1s;
+}
+
+.card:hover{
+    background-color:blue;
+    color:antiquewhite;
+    transform:scale(1.2,1.2)
+}
